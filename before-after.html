@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="See real before and after photos from ClearHaul junk removal projects: garage cleanouts, estate cleanouts, office removals, and more." />
+  <title>Before & After Gallery | ClearHaul Junk Removal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{navy:'#FFFFFF',emerald:{DEFAULT:'#E03A3E'},gold:'#FFD520'}}},corePlugins:{preflight:false}}</script>
+</head>
+<body>
+<div id="loading-screen"><div class="loader-logo">Clear<span class="green">Haul</span></div><div class="loader-bar"><div class="loader-bar-fill"></div></div><p class="loader-text">Loading...</p></div>
+
+<nav id="navbar" role="navigation">
+  <div class="container" style="display:flex;align-items:center;justify-content:space-between;gap:1rem;">
+    <a href="index.html" class="nav-logo">Clear<span class="green">Haul</span></a>
+    <div class="nav-links-desktop" style="display:flex;align-items:center;gap:1.4rem;">
+      <a href="index.html"        class="nav-link">Home</a>
+      <a href="about.html"        class="nav-link">About</a>
+      <a href="services.html"     class="nav-link">Services</a>
+      <a href="pricing.html"      class="nav-link">Pricing</a>
+      <a href="reviews.html"      class="nav-link">Reviews</a>
+      <a href="faq.html"          class="nav-link">FAQ</a>
+      <a href="contact.html"      class="nav-link">Contact</a>
+      <div class="theme-btn" id="themeBtn"><i class="fas fa-sun"></i></div>
+    </div>
+    <div style="display:flex;align-items:center;gap:.75rem;flex-shrink:0;">
+      <a href="booking.html" class="btn-primary btn-sm"><i class="fas fa-calendar-check"></i> <span class="hide-sm">Book Now</span></a>
+      <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <button onclick="closeMobileMenu()" style="position:absolute;top:1.5rem;right:1.5rem;background:rgba(255,255,255,.08);border:none;border-radius:50%;width:44px;height:44px;color:white;font-size:1.1rem;cursor:pointer;"><i class="fas fa-xmark"></i></button>
+  <a href="index.html" class="mobile-nav-link" onclick="closeMobileMenu()">Home</a>
+  <a href="about.html" class="mobile-nav-link" onclick="closeMobileMenu()">About</a>
+  <a href="services.html" class="mobile-nav-link" onclick="closeMobileMenu()">Services</a>
+  <a href="pricing.html" class="mobile-nav-link" onclick="closeMobileMenu()">Pricing</a>
+  <a href="reviews.html" class="mobile-nav-link" onclick="closeMobileMenu()">Reviews</a>
+  <a href="faq.html" class="mobile-nav-link" onclick="closeMobileMenu()">FAQ</a>
+  <a href="contact.html" class="mobile-nav-link" onclick="closeMobileMenu()">Contact</a>
+  <a href="booking.html" class="btn-primary" style="margin-top:.5rem;padding:1rem 2.5rem;"><i class="fas fa-calendar-check"></i> Book Online</a>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="container" style="position:relative;z-index:1;">
+    <div class="breadcrumb"><a href="index.html">Home</a><span class="sep">/</span><span>Before &amp; After</span></div>
+    <h1 class="page-hero-title" data-aos="fade-up">Real Results, <span class="gradient-text">Real Transformations</span></h1>
+    <p class="page-hero-desc" data-aos="fade-up" data-aos-delay="100">See exactly what we do. Every job, every time, we turn cluttered chaos into clean, clear space. Drag each slider to see the difference.</p>
+    <div style="display:flex;gap:1rem;flex-wrap:wrap;" data-aos="fade-up" data-aos-delay="200">
+      <a href="contact.html" class="btn-primary btn-lg"><i class="fas fa-tag"></i> Get Free Quote</a>
+      <a href="booking.html" class="btn-outline btn-lg"><i class="fas fa-calendar"></i> Book Pickup</a>
+    </div>
+  </div>
+</section>
+
+<!-- BEFORE & AFTER SLIDERS -->
+<section class="section-py">
+  <div class="container">
+    <p style="text-align:center;color:var(--ink-40);font-size:.85rem;margin-bottom:3rem;"><i class="fas fa-hand-pointer"></i> Drag the slider on each image left or right to compare before and after</p>
+
+    <!-- Project 1: Garage -->
+    <div style="margin-bottom:5rem;" data-aos="fade-up">
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1.25rem;flex-wrap:wrap;gap:1rem;">
+        <div><h3 style="font-family:var(--font-display);font-size:1.4rem;font-weight:800;margin-bottom:.25rem;">Project #1: Garage Cleanout</h3><p style="color:var(--ink-50);font-size:.88rem;">Maplewood, ST · 2 truckloads · Completed in 3 hours · 80% donated</p></div>
+        <div class="trust-badge"><i class="fas fa-check" style="color:var(--emerald);"></i> Verified Job</div>
+      </div>
+      <div class="ba-container" id="ba1" style="height:400px;">
+        <div class="ba-before photo-placeholder" style="border-radius:0;border-width:0;">
+          <i class="fas fa-camera"></i><span><strong>Before Photo</strong>Garage before cleanout, cluttered with boxes and old tools</span>
+        </div>
+        <div class="ba-after photo-placeholder" style="clip-path:polygon(50% 0%,100% 0%,100% 100%,50% 100%);border-radius:0;border-width:0;">
+          <i class="fas fa-camera"></i><span><strong>After Photo</strong>Garage after cleanout, swept clean and empty</span>
+        </div>
+        <div class="ba-divider" id="ba1div"><div class="ba-handle"><i class="fas fa-arrows-left-right" style="color:var(--emerald);"></i></div></div>
+        <span class="ba-label ba-label-before">BEFORE</span><span class="ba-label ba-label-after">AFTER</span>
+      </div>
+    </div>
+
+    <!-- Project 2: Estate Cleanout -->
+    <div style="margin-bottom:5rem;" data-aos="fade-up">
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1.25rem;flex-wrap:wrap;gap:1rem;">
+        <div><h3 style="font-family:var(--font-display);font-size:1.4rem;font-weight:800;margin-bottom:.25rem;">Project #2: Estate Cleanout</h3><p style="color:var(--ink-50);font-size:.88rem;">Riverside Heights · Full-home · 4 truckloads · 85% donated/recycled</p></div>
+        <div class="trust-badge"><i class="fas fa-check" style="color:var(--emerald);"></i> Verified Job</div>
+      </div>
+      <div class="ba-container" id="ba2" style="height:400px;">
+        <div class="ba-before photo-placeholder" style="border-radius:0;border-width:0;">
+          <i class="fas fa-camera"></i><span><strong>Before Photo</strong>Estate rooms before clearing, full of furniture and belongings</span>
+        </div>
+        <div class="ba-after photo-placeholder" style="clip-path:polygon(50% 0%,100% 0%,100% 100%,50% 100%);border-radius:0;border-width:0;">
+          <i class="fas fa-camera"></i><span><strong>After Photo</strong>Estate rooms after, completely cleared</span>
+        </div>
+        <div class="ba-divider" id="ba2div"><div class="ba-handle"><i class="fas fa-arrows-left-right" style="color:var(--emerald);"></i></div></div>
+        <span class="ba-label ba-label-before">BEFORE</span><span class="ba-label ba-label-after">AFTER</span>
+      </div>
+    </div>
+
+    <!-- Project 3: Backyard -->
+    <div style="margin-bottom:5rem;" data-aos="fade-up">
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1.25rem;flex-wrap:wrap;gap:1rem;">
+        <div><h3 style="font-family:var(--font-display);font-size:1.4rem;font-weight:800;margin-bottom:.25rem;">Project #3: Backyard &amp; Yard Waste</h3><p style="color:var(--ink-50);font-size:.88rem;">Greenfield District · Old shed + yard debris · Hot tub included</p></div>
+        <div class="trust-badge"><i class="fas fa-check" style="color:var(--emerald);"></i> Verified Job</div>
+      </div>
+      <div class="ba-container" id="ba3" style="height:400px;">
+        <div class="ba-before photo-placeholder" style="border-radius:0;border-width:0;">
+          <i class="fas fa-camera"></i><span><strong>Before Photo</strong>Backyard before, old shed and yard debris</span>
+        </div>
+        <div class="ba-after photo-placeholder" style="clip-path:polygon(50% 0%,100% 0%,100% 100%,50% 100%);border-radius:0;border-width:0;">
+          <i class="fas fa-camera"></i><span><strong>After Photo</strong>Backyard after, open and clean</span>
+        </div>
+        <div class="ba-divider" id="ba3div"><div class="ba-handle"><i class="fas fa-arrows-left-right" style="color:var(--emerald);"></i></div></div>
+        <span class="ba-label ba-label-before">BEFORE</span><span class="ba-label ba-label-after">AFTER</span>
+      </div>
+    </div>
+
+    <!-- Project 4 & 5 side by side -->
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:2rem;" data-aos="fade-up">
+      <div>
+        <h3 style="font-family:var(--font-display);font-size:1.2rem;font-weight:800;margin-bottom:.35rem;">Office Cleanout</h3>
+        <p style="color:var(--ink-50);font-size:.82rem;margin-bottom:1rem;">3 floors cleared · Downtown location</p>
+        <div class="ba-container" id="ba4" style="height:280px;">
+          <div class="ba-before photo-placeholder" style="border-radius:0;border-width:0;">
+            <i class="fas fa-camera"></i><span><strong>Before Photo</strong>Office floor before, desks and equipment throughout</span>
+          </div>
+          <div class="ba-after photo-placeholder" style="clip-path:polygon(50% 0%,100% 0%,100% 100%,50% 100%);border-radius:0;border-width:0;">
+            <i class="fas fa-camera"></i><span><strong>After Photo</strong>Office floor after, fully cleared</span>
+          </div>
+          <div class="ba-divider" id="ba4div"><div class="ba-handle"><i class="fas fa-arrows-left-right" style="color:var(--emerald);"></i></div></div>
+          <span class="ba-label ba-label-before">BEFORE</span><span class="ba-label ba-label-after">AFTER</span>
+        </div>
+      </div>
+      <div>
+        <h3 style="font-family:var(--font-display);font-size:1.2rem;font-weight:800;margin-bottom:.35rem;">Storage Unit Cleanout</h3>
+        <p style="color:var(--ink-50);font-size:.82rem;margin-bottom:1rem;">Full 10×20 unit · 90% donated</p>
+        <div class="ba-container" id="ba5" style="height:280px;">
+          <div class="ba-before photo-placeholder" style="border-radius:0;border-width:0;">
+            <i class="fas fa-camera"></i><span><strong>Before Photo</strong>Storage unit before, packed floor to ceiling</span>
+          </div>
+          <div class="ba-after photo-placeholder" style="clip-path:polygon(50% 0%,100% 0%,100% 100%,50% 100%);border-radius:0;border-width:0;">
+            <i class="fas fa-camera"></i><span><strong>After Photo</strong>Storage unit after, fully emptied</span>
+          </div>
+          <div class="ba-divider" id="ba5div"><div class="ba-handle"><i class="fas fa-arrows-left-right" style="color:var(--emerald);"></i></div></div>
+          <span class="ba-label ba-label-before">BEFORE</span><span class="ba-label ba-label-after">AFTER</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- RESULTS STATS -->
+<section style="background:var(--navy-light);padding:5rem 0;">
+  <div class="container">
+    <div style="text-align:center;margin-bottom:3rem;" data-aos="fade-up"><h2 class="section-title">What We Achieve <span class="gradient-text">Every Job</span></h2></div>
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;">
+      <div class="counter-card" data-aos="fade-up" data-aos-delay="50"><div class="counter-icon"><i class="fas fa-truck"></i></div><div class="counter-num" data-target="5000" data-suffix="+">0</div><div class="counter-label">Jobs Completed</div></div>
+      <div class="counter-card" data-aos="fade-up" data-aos-delay="100"><div class="counter-icon"><i class="fas fa-recycle"></i></div><div class="counter-num" data-target="98" data-suffix="%">0</div><div class="counter-label">Recycled or Donated</div></div>
+      <div class="counter-card" data-aos="fade-up" data-aos-delay="150"><div class="counter-icon"><i class="fas fa-star"></i></div><div class="counter-num" data-target="4.9" data-suffix="/5" data-decimal="1">0</div><div class="counter-label">Avg. Rating</div></div>
+      <div class="counter-card" data-aos="fade-up" data-aos-delay="200"><div class="counter-icon"><i class="fas fa-face-smile"></i></div><div class="counter-num" data-target="100" data-suffix="%">0</div><div class="counter-label">Satisfaction Rate</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section style="padding:5rem 0;">
+  <div class="container" data-aos="zoom-in">
+    <div class="cta-banner"><div style="position:relative;z-index:1;">
+      <h2 style="font-family:var(--font-display);font-size:2.5rem;font-weight:900;color:white;margin-bottom:1rem;">Ready for Your Transformation?</h2>
+      <p style="color:rgba(255,255,255,.8);font-size:1rem;max-width:440px;margin:0 auto 2rem;">Get a free quote and we'll have a crew out fast. Your before and after starts today.</p>
+      <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
+        <a href="contact.html" style="background:white;color:#B92E31;font-weight:700;padding:1rem 2.5rem;border-radius:50px;text-decoration:none;display:inline-flex;align-items:center;gap:.5rem;"><i class="fas fa-tag"></i> Free Quote</a>
+        <a href="booking.html" style="background:rgba(255,255,255,.15);color:white;font-weight:700;padding:1rem 2.5rem;border-radius:50px;text-decoration:none;border:2px solid rgba(255,255,255,.4);display:inline-flex;align-items:center;gap:.5rem;"><i class="fas fa-calendar"></i> Book Now</a>
+      </div>
+    </div></div>
+  </div>
+</section>
+
+<footer style="padding:4rem 0 2rem;"><div class="container">
+  <div style="display:grid;grid-template-columns:2fr 1fr 1fr 1.5fr;gap:3rem;margin-bottom:3rem;">
+    <div><div class="nav-logo" style="font-size:1.75rem;margin-bottom:1rem;">Clear<span class="green">Haul</span></div><p style="color:rgba(255,255,255,.45);font-size:.9rem;line-height:1.7;max-width:280px;">Fast, affordable, eco-friendly junk removal for homes and businesses. Licensed, insured, locally owned.</p></div>
+    <div><div class="footer-title">Quick Links</div><div style="display:flex;flex-direction:column;gap:.6rem;"><a href="index.html" class="footer-link">Home</a><a href="about.html" class="footer-link">About</a><a href="services.html" class="footer-link">Services</a><a href="pricing.html" class="footer-link">Pricing</a><a href="reviews.html" class="footer-link">Reviews</a><a href="faq.html" class="footer-link">FAQ</a><a href="contact.html" class="footer-link">Contact</a></div></div>
+    <div><div class="footer-title">More</div><div style="display:flex;flex-direction:column;gap:.6rem;"><a href="residential.html" class="footer-link">Residential</a><a href="commercial.html" class="footer-link">Commercial</a><a href="before-after.html" class="footer-link">Before &amp; After</a><a href="blog.html" class="footer-link">Blog</a><a href="booking.html" class="footer-link">Book Online</a></div></div>
+    <div><div class="footer-title">Contact</div><div style="display:flex;flex-direction:column;gap:.85rem;"><div style="display:flex;gap:.75rem;"><i class="fas fa-phone" style="color:var(--emerald);margin-top:.15rem;"></i><a href="tel:+15554672850" style="color:rgba(255,255,255,.6);font-size:.9rem;">(555) 467-2850</a></div><div style="display:flex;gap:.75rem;"><i class="fas fa-envelope" style="color:var(--emerald);margin-top:.15rem;"></i><a href="mailto:info@clearhaul.com" style="color:rgba(255,255,255,.6);font-size:.9rem;">info@clearhaul.com</a></div></div></div>
+  </div>
+  <div style="padding-top:2rem;border-top:1px solid rgba(255,255,255,.06);text-align:center;"><p style="color:rgba(255,255,255,.3);font-size:.82rem;">&copy; 2025 ClearHaul Junk Removal. All rights reserved.</p></div>
+</div></footer>
+
+<button class="scroll-top" id="scrollTop" onclick="scrollToTop()"><i class="fas fa-chevron-up"></i></button>
+<div class="float-quote"><a href="contact.html" class="btn-primary btn-lg" style="box-shadow:var(--glow-green),0 8px 32px rgba(0,0,0,.4);"><i class="fas fa-tag"></i> Free Quote</a></div>
+<div class="float-phone"><a href="tel:+15554672850" class="btn-gold" style="border-radius:50%;width:56px;height:56px;justify-content:center;font-size:1.2rem;"><i class="fas fa-phone"></i></a></div>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="script.js"></script>
+<script>
+// Multi-slider init
+['ba1','ba2','ba3','ba4','ba5'].forEach(id => {
+  const c = document.getElementById(id);
+  const d = document.getElementById(id + 'div');
+  if (!c || !d) return;
+  const after = c.querySelector('.ba-after');
+  let drag = false;
+  function setPos(x) {
+    const r = c.getBoundingClientRect();
+    const pct = Math.min(Math.max(((x - r.left) / r.width) * 100, 2), 98);
+    d.style.left = pct + '%';
+    after.style.clipPath = `polygon(${pct}% 0%,100% 0%,100% 100%,${pct}% 100%)`;
+  }
+  d.addEventListener('mousedown', e => { drag = true; e.preventDefault(); });
+  window.addEventListener('mouseup', () => { drag = false; });
+  window.addEventListener('mousemove', e => { if (drag) setPos(e.clientX); });
+  d.addEventListener('touchstart', () => { drag = true; }, { passive: true });
+  window.addEventListener('touchend', () => { drag = false; });
+  window.addEventListener('touchmove', e => { if (drag && e.touches[0]) setPos(e.touches[0].clientX); }, { passive: true });
+});
+</script>
+</body></html>

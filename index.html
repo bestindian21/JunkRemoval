@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ClearHaul Junk Removal: Fast, affordable, professional junk removal. Same-day service. Licensed and insured. Residential and commercial." />
+  <title>ClearHaul Junk Removal | Fast. Affordable. Professional.</title>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"ClearHaul Junk Removal","telephone":"+15554672850","email":"info@clearhaul.com","priceRange":"$$","aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"847"}}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{navy:'#FFFFFF',emerald:{DEFAULT:'#E03A3E',dark:'#B92E31',light:'#E86366'},gold:'#FFD520'}}},corePlugins:{preflight:false}}</script>
+</head>
+<body>
+<div id="loading-screen"><div class="loader-logo">Clear<span class="green">Haul</span></div><div class="loader-bar"><div class="loader-bar-fill"></div></div><p class="loader-text">Loading Excellence...</p></div>
+<div id="cookie-banner" role="alert"><div class="container flex flex-wrap items-center justify-between gap-4"><p style="color:rgba(255,255,255,0.75);font-size:.88rem;max-width:600px;">We use cookies to enhance your experience. <a href="#" style="color:var(--emerald);text-decoration:underline;">Privacy Policy</a>.</p><div style="display:flex;gap:.75rem;"><button onclick="closeCookie()" style="padding:.5rem 1.25rem;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.15);border-radius:50px;color:rgba(255,255,255,.7);font-size:.85rem;cursor:pointer;">Decline</button><button onclick="acceptCookie()" class="btn-primary btn-sm">Accept All</button></div></div></div>
+
+<!-- NAVBAR -->
+<nav id="navbar" role="navigation">
+  <div class="container" style="display:flex;align-items:center;justify-content:space-between;gap:1rem;">
+    <a href="index.html" class="nav-logo">Clear<span class="green">Haul</span></a>
+    <div class="nav-links-desktop" style="display:flex;align-items:center;gap:1.4rem;">
+      <a href="index.html"        class="nav-link active">Home</a>
+      <a href="about.html"        class="nav-link">About</a>
+      <a href="services.html"     class="nav-link">Services</a>
+      <a href="pricing.html"      class="nav-link">Pricing</a>
+      <a href="reviews.html"      class="nav-link">Reviews</a>
+      <a href="faq.html"          class="nav-link">FAQ</a>
+      <a href="contact.html"      class="nav-link">Contact</a>
+      <div class="theme-btn" id="themeBtn" title="Toggle theme"><i class="fas fa-sun"></i></div>
+    </div>
+    <div style="display:flex;align-items:center;gap:.75rem;flex-shrink:0;">
+      <a href="booking.html" class="btn-primary btn-sm"><i class="fas fa-calendar-check"></i> <span class="hide-sm">Book Now</span></a>
+      <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <button onclick="closeMobileMenu()" style="position:absolute;top:1.5rem;right:1.5rem;background:rgba(255,255,255,.08);border:none;border-radius:50%;width:44px;height:44px;color:white;font-size:1.1rem;cursor:pointer;"><i class="fas fa-xmark"></i></button>
+  <a href="index.html"        class="mobile-nav-link" onclick="closeMobileMenu()">Home</a>
+  <a href="about.html"        class="mobile-nav-link" onclick="closeMobileMenu()">About</a>
+  <a href="services.html"     class="mobile-nav-link" onclick="closeMobileMenu()">Services</a>
+  <a href="pricing.html"      class="mobile-nav-link" onclick="closeMobileMenu()">Pricing</a>
+  <a href="reviews.html"      class="mobile-nav-link" onclick="closeMobileMenu()">Reviews</a>
+  <a href="faq.html"          class="mobile-nav-link" onclick="closeMobileMenu()">FAQ</a>
+  <a href="contact.html"      class="mobile-nav-link" onclick="closeMobileMenu()">Contact</a>
+  <a href="booking.html" class="btn-primary" style="margin-top:.5rem;font-size:1.1rem;padding:1rem 2.5rem;"><i class="fas fa-calendar-check"></i> Book Online</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-shape shape-1"></div><div class="hero-shape shape-2"></div><div class="hero-shape shape-3"></div>
+  <div class="container" style="padding-top:7rem;padding-bottom:5rem;">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;">
+      <div>
+        <div class="hero-badge" data-aos="fade-down"><span class="badge-dot"></span><span>Same-Day Service Available Today</span></div>
+        <h1 class="hero-title" style="margin-top:1.25rem;margin-bottom:1.25rem;color:var(--white);" data-aos="fade-up" data-aos-delay="100">Fast. <span class="accent">Affordable.</span><br/>Professional<br/>Junk Removal.</h1>
+        <p style="font-size:1.05rem;color:var(--ink-65);max-width:520px;line-height:1.75;margin-bottom:2rem;" data-aos="fade-up" data-aos-delay="200">We remove anything you don't want, with same-day service available. Residential, commercial, construction cleanup, furniture, appliances, yard waste, and more.</p>
+        <div style="display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:2.5rem;" data-aos="fade-up" data-aos-delay="300">
+          <a href="contact.html" class="btn-primary btn-lg"><i class="fas fa-tag"></i> Get Free Quote</a>
+          <a href="booking.html" class="btn-outline btn-lg"><i class="fas fa-calendar-check"></i> Book Online</a>
+        </div>
+        <div style="display:flex;align-items:center;gap:1rem;margin-bottom:2rem;" data-aos="fade-up" data-aos-delay="400">
+          <div><div class="star-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><p style="font-size:.8rem;color:var(--ink-50);margin-top:.15rem;">4.9/5 &middot; 847+ reviews</p></div>
+          <div style="width:1px;height:40px;background:var(--border-med);"></div>
+          <div><p style="font-weight:700;font-size:1.1rem;color:var(--white);">5,000+</p><p style="font-size:.8rem;color:var(--ink-50);">Jobs Completed</p></div>
+          <div style="width:1px;height:40px;background:var(--border-med);"></div>
+          <div><p style="font-weight:700;font-size:1.1rem;color:var(--white);">98%</p><p style="font-size:.8rem;color:var(--ink-50);">Recycled or Donated</p></div>
+        </div>
+        <div style="display:flex;gap:.75rem;flex-wrap:wrap;" data-aos="fade-up" data-aos-delay="500">
+          <div class="trust-badge"><i class="fas fa-shield-alt" style="color:var(--emerald);"></i> Licensed &amp; Insured</div>
+          <div class="trust-badge"><i class="fas fa-bolt" style="color:var(--gold);"></i> Same-Day Service</div>
+          <div class="trust-badge"><i class="fas fa-leaf" style="color:var(--emerald);"></i> Eco-Friendly</div>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column;align-items:center;" data-aos="fade-left" data-aos-delay="200">
+        <div class="photo-placeholder tall" style="width:100%;">
+          <i class="fas fa-camera"></i>
+          <span><strong>Hero Photo</strong>Crew loading furniture into a branded ClearHaul truck</span>
+        </div>
+        <div class="glass-card" style="padding:1.25rem 1.75rem;margin-top:2rem;width:100%;max-width:400px;display:flex;align-items:center;justify-content:space-between;gap:1rem;" data-aos="fade-up" data-aos-delay="600">
+          <div><p style="font-size:.8rem;color:var(--ink-50);">Call us anytime</p><a href="tel:+15554672850" style="font-family:var(--font-display);font-size:1.35rem;font-weight:800;color:var(--white);">(555) 467-2850</a></div>
+          <a href="tel:+15554672850" class="btn-primary" style="padding:.75rem 1.25rem;border-radius:50%;width:52px;height:52px;justify-content:center;flex-shrink:0;"><i class="fas fa-phone"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS BANNER -->
+<div class="stats-banner"><div class="container"><div style="display:grid;grid-template-columns:repeat(4,1fr);text-align:center;">
+  <div class="stat-item" style="justify-content:center;"><i class="fas fa-truck" style="font-size:1.2rem;"></i><span style="font-weight:700;font-size:.9rem;">Same-Day Pickup</span></div>
+  <div class="stat-item" style="justify-content:center;"><i class="fas fa-shield-alt" style="font-size:1.2rem;"></i><span style="font-weight:700;font-size:.9rem;">Licensed &amp; Insured</span></div>
+  <div class="stat-item" style="justify-content:center;"><i class="fas fa-leaf" style="font-size:1.2rem;"></i><span style="font-weight:700;font-size:.9rem;">98% Eco Disposal</span></div>
+  <div class="stat-item" style="justify-content:center;"><i class="fas fa-dollar-sign" style="font-size:1.2rem;"></i><span style="font-weight:700;font-size:.9rem;">No Hidden Fees</span></div>
+</div></div></div>
+
+<!-- QUICK SERVICES PREVIEW -->
+<section class="section-py">
+  <div class="container">
+    <div class="section-header-alt" data-aos="fade-up">
+      <span class="section-label">What We Do</span><h2 class="section-title" style="margin-top:.6rem;">Our <span class="gradient-text">Services</span></h2>
+      <p style="color:var(--ink-55);margin-top:.75rem;max-width:480px;">A quick look at what we haul. Full descriptions, photos, and pricing notes live on the Services page.</p>
+      <a href="services.html" class="view-all-link" style="margin-top:1rem;">View All 16 Services <i class="fas fa-arrow-right"></i></a>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:1rem;">
+      <a href="services.html" class="service-card" data-aos="fade-up" data-aos-delay="50" style="text-decoration:none;"><div class="service-icon-wrap"><i class="fas fa-couch" style="color:var(--emerald);"></i></div><div class="service-title">Furniture Removal</div></a>
+      <a href="services.html" class="service-card" data-aos="fade-up" data-aos-delay="100" style="text-decoration:none;"><div class="service-icon-wrap"><i class="fas fa-blender" style="color:var(--emerald);"></i></div><div class="service-title">Appliance Removal</div></a>
+      <a href="services.html" class="service-card" data-aos="fade-up" data-aos-delay="150" style="text-decoration:none;"><div class="service-icon-wrap"><i class="fas fa-warehouse" style="color:var(--emerald);"></i></div><div class="service-title">Garage Cleanouts</div></a>
+      <a href="services.html" class="service-card" data-aos="fade-up" data-aos-delay="200" style="text-decoration:none;"><div class="service-icon-wrap"><i class="fas fa-house" style="color:var(--emerald);"></i></div><div class="service-title">Estate Cleanouts</div></a>
+      <a href="services.html" class="service-card" data-aos="fade-up" data-aos-delay="50" style="text-decoration:none;"><div class="service-icon-wrap"><i class="fas fa-hammer" style="color:var(--emerald);"></i></div><div class="service-title">Construction Debris</div></a>
+      <a href="services.html" class="service-card" data-aos="fade-up" data-aos-delay="100" style="text-decoration:none;"><div class="service-icon-wrap"><i class="fas fa-hot-tub-person" style="color:var(--emerald);"></i></div><div class="service-title">Hot Tub Removal</div></a>
+      <a href="services.html" class="service-card" data-aos="fade-up" data-aos-delay="150" style="text-decoration:none;"><div class="service-icon-wrap"><i class="fas fa-leaf" style="color:var(--emerald);"></i></div><div class="service-title">Yard Waste</div></a>
+      <a href="services.html" class="service-card" data-aos="fade-up" data-aos-delay="200" style="text-decoration:none;"><div class="service-icon-wrap"><i class="fas fa-box" style="color:var(--emerald);"></i></div><div class="service-title">Hoarder Cleanouts</div></a>
+    </div>
+    <div style="text-align:center;margin-top:2.5rem;" data-aos="fade-up"><a href="services.html" class="btn-outline btn-lg"><i class="fas fa-list"></i> View All 16 Services</a></div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- STATS COUNTERS -->
+<section style="background:var(--navy-light);padding:5rem 0;">
+  <div class="container">
+    <div style="text-align:center;margin-bottom:3rem;" data-aos="fade-up"><span class="section-label">By The Numbers</span><h2 class="section-title" style="margin-top:.6rem;">Results That <span class="gold-text">Speak</span></h2></div>
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;">
+      <div class="counter-card" data-aos="fade-up" data-aos-delay="50"><div class="counter-icon"><i class="fas fa-truck"></i></div><div class="counter-num" data-target="5000" data-suffix="+">0</div><div class="counter-label">Jobs Completed</div></div>
+      <div class="counter-card" data-aos="fade-up" data-aos-delay="100"><div class="counter-icon"><i class="fas fa-star"></i></div><div class="counter-num" data-target="4.9" data-suffix="/5" data-decimal="1">0</div><div class="counter-label">Customer Rating</div></div>
+      <div class="counter-card" data-aos="fade-up" data-aos-delay="150"><div class="counter-icon"><i class="fas fa-recycle"></i></div><div class="counter-num" data-target="98" data-suffix="%">0</div><div class="counter-label">Recycled or Donated</div></div>
+      <div class="counter-card" data-aos="fade-up" data-aos-delay="200"><div class="counter-icon"><i class="fas fa-clock"></i></div><div class="counter-num" data-target="24" data-suffix="hrs">0</div><div class="counter-label">Avg. Response Time</div></div>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- QUICK WHY US PREVIEW -->
+<section class="section-py">
+  <div class="container">
+    <div class="preview-header" data-aos="fade-up">
+      <div><span class="section-label">Why ClearHaul</span><h2 class="section-title" style="margin-top:.6rem;">Built on <span class="gradient-text">Trust</span></h2></div>
+      <a href="about.html" class="view-all-link">Learn About Us <i class="fas fa-arrow-right"></i></a>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;" data-aos="fade-up" data-aos-delay="100">
+      <div class="feature-grid-item"><div class="feature-icon"><i class="fas fa-bolt"></i></div><div><div class="feature-label">Same-Day Service</div><div class="feature-desc">Call by noon and we can often come today.</div></div></div>
+      <div class="feature-grid-item"><div class="feature-icon"><i class="fas fa-tag"></i></div><div><div class="feature-label">Upfront Pricing</div><div class="feature-desc">You see the price before we start.</div></div></div>
+      <div class="feature-grid-item"><div class="feature-icon"><i class="fas fa-shield-halved"></i></div><div><div class="feature-label">Licensed &amp; Insured</div><div class="feature-desc">Full coverage on every job.</div></div></div>
+    </div>
+    <p style="text-align:center;color:var(--ink-45);font-size:.85rem;margin-top:1.5rem;" data-aos="fade-up">Plus a professional crew, eco-friendly disposal, and no hidden fees. <a href="about.html" style="color:var(--emerald);">See the full list &rarr;</a></p>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- QUICK PRICING PREVIEW -->
+<section style="background:var(--navy-light);padding:6rem 0;">
+  <div class="container">
+    <div class="preview-header" data-aos="fade-up">
+      <div><span class="section-label">Transparent Pricing</span><h2 class="section-title" style="margin-top:.6rem;">Simple <span class="gradient-text">Pricing</span></h2></div>
+      <a href="pricing.html" class="view-all-link">Full Pricing Details <i class="fas fa-arrow-right"></i></a>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;" data-aos="fade-up" data-aos-delay="100">
+      <div class="pricing-card"><div class="pricing-name">Starter</div><div class="pricing-desc">1/8 Truck Load</div><div class="pricing-price">$99<span style="font-size:1rem;color:var(--ink-50);">+</span></div><div class="pricing-divider"></div><div class="pricing-feature"><div class="pricing-check"><i class="fas fa-check"></i></div>1 to 2 small items</div><div class="pricing-feature"><div class="pricing-check"><i class="fas fa-check"></i></div>Labor included</div><div class="pricing-feature"><div class="pricing-check"><i class="fas fa-check"></i></div>No hidden fees</div><div style="margin-top:1.5rem;"><a href="pricing.html" class="btn-outline" style="width:100%;justify-content:center;display:flex;">Get Quote</a></div></div>
+      <div class="pricing-card"><div class="pricing-name">Standard</div><div class="pricing-desc">Quarter Truck</div><div class="pricing-price">$199<span style="font-size:1rem;color:var(--ink-50);">+</span></div><div class="pricing-divider"></div><div class="pricing-feature"><div class="pricing-check"><i class="fas fa-check"></i></div>3 to 5 items or a small room</div><div class="pricing-feature"><div class="pricing-check"><i class="fas fa-check"></i></div>Labor included</div><div class="pricing-feature"><div class="pricing-check"><i class="fas fa-check"></i></div>Same-day available</div><div style="margin-top:1.5rem;"><a href="pricing.html" class="btn-outline" style="width:100%;justify-content:center;display:flex;">Get Quote</a></div></div>
+      <div class="pricing-card popular" style="overflow:hidden;"><div class="popular-tag">Most Popular</div><div class="pricing-name" style="color:var(--emerald);">Premium</div><div class="pricing-desc">Half Truck</div><div class="pricing-price">$349<span style="font-size:1rem;color:var(--ink-50);">+</span></div><div class="pricing-divider"></div><div class="pricing-feature"><div class="pricing-check"><i class="fas fa-check"></i></div>Multiple rooms</div><div class="pricing-feature"><div class="pricing-check"><i class="fas fa-check"></i></div>Priority scheduling</div><div class="pricing-feature"><div class="pricing-check"><i class="fas fa-check"></i></div>Free donation sort</div><div style="margin-top:1.5rem;"><a href="pricing.html" class="btn-primary" style="width:100%;justify-content:center;display:flex;">Get Quote</a></div></div>
+      <div class="pricing-card"><div class="pricing-name">Full Truck</div><div class="pricing-desc">Commercial / Large</div><div class="pricing-price">$599<span style="font-size:1rem;color:var(--ink-50);">+</span></div><div class="pricing-divider"></div><div class="pricing-feature"><div class="pricing-check"><i class="fas fa-check"></i></div>Full cleanouts</div><div class="pricing-feature"><div class="pricing-check"><i class="fas fa-check"></i></div>Multiple crew</div><div class="pricing-feature"><div class="pricing-check"><i class="fas fa-check"></i></div>Commercial invoice</div><div style="margin-top:1.5rem;"><a href="pricing.html" class="btn-gold" style="width:100%;justify-content:center;display:flex;">Get Quote</a></div></div>
+    </div>
+    <p style="text-align:center;color:var(--ink-35);font-size:.85rem;margin-top:2rem;" data-aos="fade-up"><i class="fas fa-info-circle"></i> Final price confirmed on-site. We never charge more than quoted. <a href="pricing.html" style="color:var(--emerald);">See full pricing details &rarr;</a></p>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- BEFORE & AFTER PREVIEW -->
+<section class="section-py">
+  <div class="container">
+    <div class="preview-header" data-aos="fade-up">
+      <div><span class="section-label">Real Results</span><h2 class="section-title" style="margin-top:.6rem;">Before &amp; <span class="gradient-text">After</span></h2></div>
+      <a href="before-after.html" class="view-all-link">See Full Gallery <i class="fas fa-arrow-right"></i></a>
+    </div>
+    <div class="ba-container" id="baContainer" data-aos="fade-up" style="max-height:380px;">
+      <div class="ba-before photo-placeholder" id="baBefore" style="border-radius:0;border-width:0;">
+        <i class="fas fa-camera"></i><span><strong>Before Photo</strong>Garage cleanout, cluttered</span>
+      </div>
+      <div class="ba-after photo-placeholder" id="baAfter" style="border-radius:0;border-width:0;">
+        <i class="fas fa-camera"></i><span><strong>After Photo</strong>Garage cleanout, spotless</span>
+      </div>
+      <div class="ba-divider" id="baDivider"><div class="ba-handle"><i class="fas fa-arrows-left-right" style="color:var(--emerald);"></i></div></div>
+      <span class="ba-label ba-label-before">BEFORE</span><span class="ba-label ba-label-after">AFTER</span>
+    </div>
+    <p style="text-align:center;color:var(--ink-30);font-size:.82rem;margin-top:1rem;"><i class="fas fa-hand-pointer"></i> Drag slider to compare &middot; <a href="before-after.html" style="color:var(--emerald);">See 5 full project galleries &rarr;</a></p>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- REVIEWS PREVIEW -->
+<section style="background:var(--navy-light);padding:6rem 0;">
+  <div class="container">
+    <div class="preview-header" data-aos="fade-up">
+      <div><span class="section-label">Customer Reviews</span><h2 class="section-title" style="margin-top:.6rem;">What Clients <span class="gradient-text">Say</span></h2></div>
+      <a href="reviews.html" class="view-all-link">See All Reviews <i class="fas fa-arrow-right"></i></a>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;" data-aos="fade-up" data-aos-delay="100">
+      <div class="testimonial-card"><div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem;"><div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><div class="google-icon">G</div></div><p style="color:var(--ink-72);line-height:1.7;font-size:.92rem;margin-bottom:1.5rem;">"ClearHaul came the same day. Fast, professional, and left my garage spotless. Pricing was exactly as quoted, with zero surprises. Highly recommend!"</p><div style="display:flex;align-items:center;gap:.75rem;"><div class="photo-placeholder short" style="width:48px;height:48px;min-height:0;padding:0;border-radius:50%;"><i class="fas fa-camera" style="font-size:.9rem;"></i></div><div><div style="font-weight:700;font-size:.9rem;color:var(--white);">Sarah M.</div><div style="font-size:.78rem;color:var(--ink-40);">Garage Cleanout</div></div></div></div>
+      <div class="testimonial-card"><div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem;"><div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><div class="google-icon">G</div></div><p style="color:var(--ink-72);line-height:1.7;font-size:.92rem;margin-bottom:1.5rem;">"Used ClearHaul for an estate cleanout after my mother passed. Incredibly kind and respectful throughout. I'm so grateful for their professionalism."</p><div style="display:flex;align-items:center;gap:.75rem;"><div class="photo-placeholder short" style="width:48px;height:48px;min-height:0;padding:0;border-radius:50%;"><i class="fas fa-camera" style="font-size:.9rem;"></i></div><div><div style="font-weight:700;font-size:.9rem;color:var(--white);">James T.</div><div style="font-size:.78rem;color:var(--ink-40);">Estate Cleanout</div></div></div></div>
+      <div class="testimonial-card"><div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem;"><div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><div class="google-icon">G</div></div><p style="color:var(--ink-72);line-height:1.7;font-size:.92rem;margin-bottom:1.5rem;">"My go-to for every tenant turnover. Reliable, affordable, and always professional. The easiest vendor relationship I have as a property manager."</p><div style="display:flex;align-items:center;gap:.75rem;"><div class="photo-placeholder short" style="width:48px;height:48px;min-height:0;padding:0;border-radius:50%;"><i class="fas fa-camera" style="font-size:.9rem;"></i></div><div><div style="font-weight:700;font-size:.9rem;color:var(--white);">Rachel L.</div><div style="font-size:.78rem;color:var(--ink-40);">Property Manager</div></div></div></div>
+    </div>
+    <div style="text-align:center;margin-top:2rem;" data-aos="fade-up"><a href="reviews.html" class="btn-outline btn-lg"><i class="fas fa-star"></i> See All 847+ Reviews</a></div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- FAQ PREVIEW -->
+<section class="section-py">
+  <div class="container">
+    <div class="preview-header" data-aos="fade-up">
+      <div><span class="section-label">Quick Answers</span><h2 class="section-title" style="margin-top:.6rem;">Frequently <span class="gradient-text">Asked</span></h2></div>
+      <a href="faq.html" class="view-all-link">See Full FAQ <i class="fas fa-arrow-right"></i></a>
+    </div>
+    <div style="max-width:800px;" data-aos="fade-up" data-aos-delay="100">
+      <div class="faq-item open"><button class="faq-btn" onclick="toggleFaq(this)"><span>How much does junk removal cost?</span><div class="faq-ico"><i class="fas fa-plus"></i></div></button><div class="faq-body"><p>Pricing starts at $99 for small loads and goes up to $599 or more for a full truck. We always provide an upfront quote, so there are no hidden fees. <a href="pricing.html" style="color:var(--emerald);">See full pricing &rarr;</a></p></div></div>
+      <div class="faq-item"><button class="faq-btn" onclick="toggleFaq(this)"><span>How quickly can you come?</span><div class="faq-ico"><i class="fas fa-plus"></i></div></button><div class="faq-body"><p>Often the same day. Call before noon and we can usually schedule within 2 to 4 hours, and within 24 hours at the latest. <a href="faq.html" style="color:var(--emerald);">See more answers &rarr;</a></p></div></div>
+    </div>
+    <div style="text-align:center;margin-top:2.5rem;" data-aos="fade-up"><a href="faq.html" class="btn-outline"><i class="fas fa-question-circle"></i> See All FAQ</a></div>
+  </div>
+</section>
+
+<!-- CTA BANNER -->
+<section style="padding:5rem 0;background:var(--navy-light);">
+  <div class="container" data-aos="zoom-in">
+    <div class="cta-banner">
+      <div style="position:relative;z-index:1;">
+        <div style="font-size:2.5rem;margin-bottom:1rem;color:var(--emerald);"><i class="fas fa-truck"></i></div>
+        <h2 style="font-family:var(--font-display);font-size:clamp(2rem,4vw,3rem);font-weight:900;color:white;margin-bottom:1rem;">Ready to Clear Your Space?</h2>
+        <p style="color:rgba(255,255,255,.8);font-size:1.05rem;max-width:520px;margin:0 auto 2.5rem;line-height:1.7;">Get a free quote in minutes or book your pickup online right now. Same-day service is available.</p>
+        <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
+          <a href="contact.html" style="background:white;color:#B92E31;font-weight:700;padding:1rem 2.5rem;border-radius:50px;text-decoration:none;font-size:1rem;transition:transform .2s,box-shadow .2s;display:inline-flex;align-items:center;gap:.5rem;" onmouseover="this.style.transform='translateY(-3px)';this.style.boxShadow='0 12px 32px rgba(0,0,0,0.3)'" onmouseout="this.style.transform='';this.style.boxShadow=''"><i class="fas fa-tag"></i> Free Quote</a>
+          <a href="booking.html" style="background:rgba(255,255,255,.15);color:white;font-weight:700;padding:1rem 2.5rem;border-radius:50px;text-decoration:none;font-size:1rem;border:2px solid rgba(255,255,255,.4);transition:all .2s;display:inline-flex;align-items:center;gap:.5rem;" onmouseover="this.style.background='rgba(255,255,255,.25)'" onmouseout="this.style.background='rgba(255,255,255,.15)'"><i class="fas fa-calendar-check"></i> Book Online</a>
+          <a href="tel:+15554672850" style="background:rgba(255,255,255,.15);color:white;font-weight:700;padding:1rem 2.5rem;border-radius:50px;text-decoration:none;font-size:1rem;border:2px solid rgba(255,255,255,.4);transition:all .2s;display:inline-flex;align-items:center;gap:.5rem;" onmouseover="this.style.background='rgba(255,255,255,.25)'" onmouseout="this.style.background='rgba(255,255,255,.15)'"><i class="fas fa-phone"></i> (555) 467-2850</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter-section section-py-sm"><div class="container" style="position:relative;z-index:1;"><div style="display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;" data-aos="fade-up"><div><h2 style="font-family:var(--font-display);font-size:2rem;font-weight:800;color:white;margin-bottom:.75rem;">Get Tips &amp; Seasonal Deals</h2><p style="color:rgba(255,255,255,.75);">Join 3,000+ homeowners who get our discounts and decluttering tips.</p></div><form onsubmit="handleNewsletter(event)" style="display:flex;gap:.75rem;"><input type="email" class="nl-input" placeholder="Your email address..." required /><button type="submit" style="background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.3);color:white;font-weight:700;padding:.875rem 1.5rem;border-radius:50px;cursor:pointer;white-space:nowrap;">Subscribe <i class="fas fa-arrow-right"></i></button></form></div></div></section>
+
+<!-- FOOTER -->
+<footer style="padding:5rem 0 2rem;"><div class="container"><div style="display:grid;grid-template-columns:2fr 1fr 1fr 1.5fr;gap:3rem;margin-bottom:4rem;">
+  <div><div class="nav-logo" style="font-size:1.75rem;margin-bottom:1rem;">Clear<span class="green">Haul</span></div><p style="color:rgba(255,255,255,.45);font-size:.9rem;line-height:1.7;max-width:280px;margin-bottom:1.5rem;">Fast, affordable, eco-friendly junk removal for homes and businesses. Licensed, insured, locally owned.</p><div style="display:flex;gap:.75rem;"><a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a><a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a><a href="#" class="social-link" aria-label="Google"><i class="fab fa-google"></i></a><a href="#" class="social-link" aria-label="Yelp"><i class="fab fa-yelp"></i></a></div></div>
+  <div><div class="footer-title">Quick Links</div><div style="display:flex;flex-direction:column;gap:.6rem;"><a href="index.html" class="footer-link">Home</a><a href="about.html" class="footer-link">About</a><a href="services.html" class="footer-link">Services</a><a href="pricing.html" class="footer-link">Pricing</a><a href="reviews.html" class="footer-link">Reviews</a><a href="faq.html" class="footer-link">FAQ</a><a href="contact.html" class="footer-link">Contact</a></div></div>
+  <div><div class="footer-title">More</div><div style="display:flex;flex-direction:column;gap:.6rem;"><a href="residential.html" class="footer-link">Residential</a><a href="commercial.html" class="footer-link">Commercial</a><a href="before-after.html" class="footer-link">Before &amp; After</a><a href="blog.html" class="footer-link">Blog</a><a href="booking.html" class="footer-link">Book Online</a></div></div>
+  <div><div class="footer-title">Contact Us</div><div style="display:flex;flex-direction:column;gap:.85rem;"><div style="display:flex;align-items:flex-start;gap:.75rem;"><i class="fas fa-phone" style="color:var(--emerald);margin-top:.15rem;"></i><a href="tel:+15554672850" style="color:rgba(255,255,255,.6);font-size:.9rem;">(555) 467-2850</a></div><div style="display:flex;align-items:flex-start;gap:.75rem;"><i class="fas fa-envelope" style="color:var(--emerald);margin-top:.15rem;"></i><a href="mailto:info@clearhaul.com" style="color:rgba(255,255,255,.6);font-size:.9rem;">info@clearhaul.com</a></div><div style="display:flex;align-items:flex-start;gap:.75rem;"><i class="fas fa-clock" style="color:var(--emerald);margin-top:.15rem;"></i><span style="color:rgba(255,255,255,.6);font-size:.9rem;">Mon-Fri 7am-7pm<br/>Sat 8am-5pm, Sun 9am-3pm</span></div></div></div>
+</div>
+<div style="padding-top:2rem;border-top:1px solid rgba(255,255,255,.06);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;">
+  <p style="color:rgba(255,255,255,.3);font-size:.82rem;">&copy; 2025 ClearHaul Junk Removal. All rights reserved. Licensed &amp; Insured.</p>
+  <div style="display:flex;gap:1.5rem;"><a href="#" style="color:rgba(255,255,255,.3);font-size:.82rem;">Privacy Policy</a><a href="#" style="color:rgba(255,255,255,.3);font-size:.82rem;">Terms of Service</a></div>
+</div></div></footer>
+
+<!-- FLOATING ELEMENTS -->
+<button class="scroll-top" id="scrollTop" onclick="scrollToTop()" aria-label="Scroll to top"><i class="fas fa-chevron-up"></i></button>
+<div class="float-quote"><a href="contact.html" class="btn-primary btn-lg" style="box-shadow:var(--glow-green),0 8px 32px rgba(0,0,0,.4);"><i class="fas fa-tag"></i> Free Quote</a></div>
+<div class="float-phone"><a href="tel:+15554672850" class="btn-gold" style="border-radius:50%;width:56px;height:56px;justify-content:center;font-size:1.2rem;"><i class="fas fa-phone"></i></a></div>
+<button class="chatbot-toggle" id="chatbotToggle" aria-label="Chat"><i class="fas fa-comment-dots"></i></button>
+<div class="chatbot-window" id="chatbotWindow"><div class="chatbot-header"><div class="chat-avatar"><i class="fas fa-headset" style="color:#fff;"></i></div><div><div style="font-weight:700;font-size:.9rem;">ClearHaul Assistant</div><div style="font-size:.75rem;color:rgba(255,255,255,.7);">Online</div></div><button onclick="document.getElementById('chatbotWindow').classList.remove('open')" style="margin-left:auto;background:none;border:none;color:rgba(255,255,255,.6);font-size:1.1rem;cursor:pointer;"><i class="fas fa-xmark"></i></button></div><div class="chatbot-messages" id="chatMessages"><div class="chat-msg bot">Hi there. How can I help you today?</div><div style="display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.25rem;"><button onclick="chatReply('pricing')" style="padding:.35rem .75rem;background:rgba(224,58,62,.15);border:1px solid rgba(224,58,62,.3);border-radius:20px;color:var(--emerald);font-size:.78rem;cursor:pointer;"><i class="fas fa-tag"></i> Pricing</button><button onclick="chatReply('schedule')" style="padding:.35rem .75rem;background:rgba(224,58,62,.15);border:1px solid rgba(224,58,62,.3);border-radius:20px;color:var(--emerald);font-size:.78rem;cursor:pointer;"><i class="fas fa-calendar"></i> Schedule</button><button onclick="chatReply('services')" style="padding:.35rem .75rem;background:rgba(224,58,62,.15);border:1px solid rgba(224,58,62,.3);border-radius:20px;color:var(--emerald);font-size:.78rem;cursor:pointer;"><i class="fas fa-truck"></i> Services</button></div></div><div class="chatbot-input"><input type="text" id="chatInput" placeholder="Type a message..." onkeydown="if(event.key==='Enter')sendChat()" /><button onclick="sendChat()" style="background:var(--emerald);border:none;border-radius:8px;color:white;padding:.5rem .75rem;cursor:pointer;"><i class="fas fa-paper-plane"></i></button></div></div>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="script.js"></script>
+</body></html>

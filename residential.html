@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Residential junk removal by ClearHaul. Garage cleanouts, furniture removal, yard waste, moving cleanup, estate cleanouts. Same-day service for homeowners." />
+  <title>Residential Junk Removal | ClearHaul</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{navy:'#FFFFFF',emerald:{DEFAULT:'#E03A3E'},gold:'#FFD520'}}},corePlugins:{preflight:false}}</script>
+</head>
+<body>
+<div id="loading-screen"><div class="loader-logo">Clear<span class="green">Haul</span></div><div class="loader-bar"><div class="loader-bar-fill"></div></div><p class="loader-text">Loading...</p></div>
+
+<nav id="navbar" role="navigation">
+  <div class="container" style="display:flex;align-items:center;justify-content:space-between;gap:1rem;">
+    <a href="index.html" class="nav-logo">Clear<span class="green">Haul</span></a>
+    <div class="nav-links-desktop" style="display:flex;align-items:center;gap:1.4rem;">
+      <a href="index.html"        class="nav-link">Home</a>
+      <a href="about.html"        class="nav-link">About</a>
+      <a href="services.html"     class="nav-link">Services</a>
+      <a href="pricing.html"      class="nav-link">Pricing</a>
+      <a href="reviews.html"      class="nav-link">Reviews</a>
+      <a href="faq.html"          class="nav-link">FAQ</a>
+      <a href="contact.html"      class="nav-link">Contact</a>
+      <div class="theme-btn" id="themeBtn"><i class="fas fa-sun"></i></div>
+    </div>
+    <div style="display:flex;align-items:center;gap:.75rem;flex-shrink:0;">
+      <a href="booking.html" class="btn-primary btn-sm"><i class="fas fa-calendar-check"></i> <span class="hide-sm">Book Now</span></a>
+      <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <button onclick="closeMobileMenu()" style="position:absolute;top:1.5rem;right:1.5rem;background:rgba(255,255,255,.08);border:none;border-radius:50%;width:44px;height:44px;color:white;font-size:1.1rem;cursor:pointer;"><i class="fas fa-xmark"></i></button>
+  <a href="index.html" class="mobile-nav-link" onclick="closeMobileMenu()">Home</a>
+  <a href="about.html" class="mobile-nav-link" onclick="closeMobileMenu()">About</a>
+  <a href="services.html" class="mobile-nav-link" onclick="closeMobileMenu()">Services</a>
+  <a href="pricing.html" class="mobile-nav-link" onclick="closeMobileMenu()">Pricing</a>
+  <a href="reviews.html" class="mobile-nav-link" onclick="closeMobileMenu()">Reviews</a>
+  <a href="faq.html" class="mobile-nav-link" onclick="closeMobileMenu()">FAQ</a>
+  <a href="contact.html" class="mobile-nav-link" onclick="closeMobileMenu()">Contact</a>
+  <a href="booking.html" class="btn-primary" style="margin-top:.5rem;padding:1rem 2.5rem;"><i class="fas fa-calendar-check"></i> Book Online</a>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="container" style="position:relative;z-index:1;">
+    <div class="breadcrumb"><a href="index.html">Home</a><span class="sep">/</span><span>Residential</span></div>
+    <h1 class="page-hero-title" data-aos="fade-up"><span class="gradient-text">Residential</span> Junk Removal</h1>
+    <p class="page-hero-desc" data-aos="fade-up" data-aos-delay="100">Your home deserves to breathe again. From a single sofa to a full garage cleanout, our friendly crew handles the heavy lifting, same or next day.</p>
+    <div style="display:flex;gap:1rem;flex-wrap:wrap;" data-aos="fade-up" data-aos-delay="200">
+      <a href="booking.html" class="btn-primary btn-lg"><i class="fas fa-calendar-check"></i> Book Same-Day</a>
+      <a href="pricing.html" class="btn-outline btn-lg"><i class="fas fa-dollar-sign"></i> See Pricing</a>
+    </div>
+  </div>
+</section>
+
+<!-- POPULAR SERVICES -->
+<section class="section-py">
+  <div class="container">
+    <div style="text-align:center;margin-bottom:3rem;" data-aos="fade-up">
+      <span class="section-label">Most Requested</span>
+      <h2 class="section-title" style="margin-top:.75rem;">Popular <span class="gradient-text">Home Services</span></h2>
+      <p style="color:var(--ink-50);max-width:500px;margin:.75rem auto 0;">Everything homeowners need, handled by our experienced crew with care and respect for your space. <a href="services.html" style="color:var(--emerald);font-weight:600;">See full service details &rarr;</a></p>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;">
+
+      <div class="service-card" data-aos="fade-up" data-aos-delay="50">
+        <div class="service-icon-wrap"><i class="fas fa-warehouse" style="color:var(--emerald);"></i></div>
+        <h3 class="service-title">Garage Cleanout</h3>
+        <p class="service-desc">Years of accumulated items cleared in a single visit, sorted for donation, with a floor sweep when we're done.</p>
+      </div>
+
+      <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="service-icon-wrap"><i class="fas fa-couch" style="color:var(--emerald);"></i></div>
+        <h3 class="service-title">Furniture Removal</h3>
+        <p class="service-desc">Sofas, sectionals, beds, dressers, and tables carried out from any room, no matter how tight the access.</p>
+      </div>
+
+      <div class="service-card" data-aos="fade-up" data-aos-delay="150">
+        <div class="service-icon-wrap"><i class="fas fa-truck-moving" style="color:var(--emerald);"></i></div>
+        <h3 class="service-title">Moving Cleanup</h3>
+        <p class="service-desc">Leaving items behind? We clear whatever didn't make it onto the truck, from boxes to broken furniture.</p>
+      </div>
+
+      <div class="service-card" data-aos="fade-up" data-aos-delay="50">
+        <div class="service-icon-wrap"><i class="fas fa-leaf" style="color:var(--emerald);"></i></div>
+        <h3 class="service-title">Yard Waste</h3>
+        <p class="service-desc">Branches, brush, leaves, dirt, old sod, and garden debris. We make your yard look clean again fast.</p>
+      </div>
+
+      <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="service-icon-wrap"><i class="fas fa-house" style="color:var(--emerald);"></i></div>
+        <h3 class="service-title">Estate Cleanout</h3>
+        <p class="service-desc">Compassionate, thorough estate cleanouts. We work with families to sort, donate, and clear with care.</p>
+      </div>
+
+      <div class="service-card" data-aos="fade-up" data-aos-delay="150">
+        <div class="service-icon-wrap"><i class="fas fa-hot-tub-person" style="color:var(--emerald);"></i></div>
+        <h3 class="service-title">Hot Tub Removal</h3>
+        <p class="service-desc">Full dismantling, haul-away, and ground cleanup, restoring your deck or yard to usable space.</p>
+      </div>
+
+    </div>
+    <div style="text-align:center;margin-top:2.5rem;" data-aos="fade-up"><a href="services.html" class="btn-outline"><i class="fas fa-list"></i> View All 16 Services</a></div>
+  </div>
+</section>
+
+<!-- SEASONAL SERVICES -->
+<section style="background:var(--navy-light);padding:5rem 0;">
+  <div class="container">
+    <div style="text-align:center;margin-bottom:3rem;" data-aos="fade-up">
+      <span class="section-label">Seasonal</span>
+      <h2 class="section-title" style="margin-top:.75rem;">Year-Round <span class="gradient-text">Solutions</span></h2>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;">
+      <div class="glass-card" data-aos="fade-up" data-aos-delay="50" style="text-align:center;">
+        <div style="font-size:2rem;margin-bottom:.75rem;color:var(--emerald);"><i class="fas fa-seedling"></i></div>
+        <h3 style="font-weight:700;margin-bottom:.5rem;color:var(--white);">Spring</h3>
+        <p style="font-size:.85rem;color:var(--ink-50);">Spring cleaning, garage refresh, post-winter yard debris, old patio furniture removal.</p>
+      </div>
+      <div class="glass-card" data-aos="fade-up" data-aos-delay="100" style="text-align:center;">
+        <div style="font-size:2rem;margin-bottom:.75rem;color:var(--gold-dk);"><i class="fas fa-sun"></i></div>
+        <h3 style="font-weight:700;margin-bottom:.5rem;color:var(--white);">Summer</h3>
+        <p style="font-size:.85rem;color:var(--ink-50);">Moving season cleanouts, renovation debris, shed and deck demolition, pool equipment removal.</p>
+      </div>
+      <div class="glass-card" data-aos="fade-up" data-aos-delay="150" style="text-align:center;">
+        <div style="font-size:2rem;margin-bottom:.75rem;color:var(--emerald);"><i class="fas fa-leaf"></i></div>
+        <h3 style="font-weight:700;margin-bottom:.5rem;color:var(--white);">Fall</h3>
+        <p style="font-size:.85rem;color:var(--ink-50);">Pre-holiday declutter, storage unit cleanouts, yard waste removal, old appliance haul-away.</p>
+      </div>
+      <div class="glass-card" data-aos="fade-up" data-aos-delay="200" style="text-align:center;">
+        <div style="font-size:2rem;margin-bottom:.75rem;color:var(--gold-dk);"><i class="fas fa-snowflake"></i></div>
+        <h3 style="font-weight:700;margin-bottom:.5rem;color:var(--white);">Winter</h3>
+        <p style="font-size:.85rem;color:var(--ink-50);">Post-holiday purge, indoor furniture upgrades, pre-listing cleanouts, estate clearances.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="section-py">
+  <div class="container">
+    <div style="text-align:center;margin-bottom:3rem;" data-aos="fade-up">
+      <span class="section-label">Simple Process</span>
+      <h2 class="section-title" style="margin-top:.75rem;">3 Easy <span class="gradient-text">Steps</span></h2>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;max-width:800px;margin:0 auto;">
+      <div style="text-align:center;" data-aos="fade-up" data-aos-delay="50">
+        <div style="width:72px;height:72px;border-radius:50%;background:linear-gradient(135deg,var(--emerald),var(--emerald-dk));display:flex;align-items:center;justify-content:center;font-size:1.6rem;color:#fff;margin:0 auto 1.25rem;box-shadow:var(--glow-green);"><i class="fas fa-phone"></i></div>
+        <h3 style="font-weight:700;margin-bottom:.6rem;color:var(--white);">1. Book Online or Call</h3>
+        <p style="font-size:.88rem;color:var(--ink-50);">Choose a time slot online or call us for same-day service. We'll confirm in minutes.</p>
+      </div>
+      <div style="text-align:center;" data-aos="fade-up" data-aos-delay="100">
+        <div style="width:72px;height:72px;border-radius:50%;background:linear-gradient(135deg,var(--gold),var(--gold-dk));display:flex;align-items:center;justify-content:center;font-size:1.6rem;color:var(--black);margin:0 auto 1.25rem;box-shadow:0 0 20px rgba(255,213,32,.35);"><i class="fas fa-truck"></i></div>
+        <h3 style="font-weight:700;margin-bottom:.6rem;color:var(--white);">2. We Arrive &amp; Quote</h3>
+        <p style="font-size:.88rem;color:var(--ink-50);">Our crew arrives on time, surveys the items, and gives you a firm quote. No obligation.</p>
+      </div>
+      <div style="text-align:center;" data-aos="fade-up" data-aos-delay="150">
+        <div style="width:72px;height:72px;border-radius:50%;background:var(--black);display:flex;align-items:center;justify-content:center;font-size:1.6rem;color:#fff;margin:0 auto 1.25rem;box-shadow:0 0 20px rgba(17,17,17,.25);"><i class="fas fa-check"></i></div>
+        <h3 style="font-weight:700;margin-bottom:.6rem;color:var(--white);">3. We Haul &amp; Clean</h3>
+        <p style="font-size:.88rem;color:var(--ink-50);">Approve the quote and we load everything, sweep the space clean, and you're done. That's it.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOMEOWNER TRUST SIGNALS -->
+<section style="background:var(--navy-light);padding:5rem 0;">
+  <div class="container">
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;text-align:center;">
+      <div data-aos="fade-up" data-aos-delay="50">
+        <div style="font-size:2.5rem;font-weight:900;font-family:var(--font-display);color:var(--emerald);" data-target="5000" data-suffix="+">0</div>
+        <div style="font-size:.85rem;color:var(--ink-50);margin-top:.3rem;">Homes Served</div>
+      </div>
+      <div data-aos="fade-up" data-aos-delay="100">
+        <div style="font-size:2.5rem;font-weight:900;font-family:var(--font-display);color:var(--gold-dk);" data-target="4.9" data-suffix="/5" data-decimal="1">0</div>
+        <div style="font-size:.85rem;color:var(--ink-50);margin-top:.3rem;">Average Rating</div>
+      </div>
+      <div data-aos="fade-up" data-aos-delay="150">
+        <div style="font-size:2.5rem;font-weight:900;font-family:var(--font-display);color:var(--emerald);" data-target="98" data-suffix="%">0</div>
+        <div style="font-size:.85rem;color:var(--ink-50);margin-top:.3rem;">Recycled/Donated</div>
+      </div>
+      <div data-aos="fade-up" data-aos-delay="200">
+        <div style="font-size:2.5rem;font-weight:900;font-family:var(--font-display);color:var(--gold-dk);" data-target="24" data-suffix="hr">0</div>
+        <div style="font-size:.85rem;color:var(--ink-50);margin-top:.3rem;">Response Time</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section style="padding:5rem 0;">
+  <div class="container" data-aos="zoom-in">
+    <div class="cta-banner"><div style="position:relative;z-index:1;">
+      <h2 style="font-family:var(--font-display);font-size:2.5rem;font-weight:900;color:white;margin-bottom:1rem;">Ready to Reclaim Your Space?</h2>
+      <p style="color:rgba(255,255,255,.8);max-width:440px;margin:0 auto 2rem;">Book online now and get same or next-day service. First-time customers save 10%.</p>
+      <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
+        <a href="booking.html" style="background:white;color:#B92E31;font-weight:700;padding:1rem 2.5rem;border-radius:50px;text-decoration:none;display:inline-flex;align-items:center;gap:.5rem;"><i class="fas fa-calendar-check"></i> Book Online</a>
+        <a href="contact.html" style="background:rgba(255,255,255,.15);color:white;font-weight:700;padding:1rem 2.5rem;border-radius:50px;text-decoration:none;border:2px solid rgba(255,255,255,.4);display:inline-flex;align-items:center;gap:.5rem;"><i class="fas fa-tag"></i> Free Quote</a>
+      </div>
+    </div></div>
+  </div>
+</section>
+
+<footer style="padding:4rem 0 2rem;"><div class="container">
+  <div style="display:grid;grid-template-columns:2fr 1fr 1fr 1.5fr;gap:3rem;margin-bottom:3rem;">
+    <div><div class="nav-logo" style="font-size:1.75rem;margin-bottom:1rem;">Clear<span class="green">Haul</span></div><p style="color:rgba(255,255,255,.45);font-size:.9rem;line-height:1.7;max-width:280px;">Fast, affordable, eco-friendly junk removal for homes and businesses. Licensed, insured, locally owned.</p></div>
+    <div><div class="footer-title">Quick Links</div><div style="display:flex;flex-direction:column;gap:.6rem;"><a href="index.html" class="footer-link">Home</a><a href="about.html" class="footer-link">About</a><a href="services.html" class="footer-link">Services</a><a href="pricing.html" class="footer-link">Pricing</a><a href="reviews.html" class="footer-link">Reviews</a><a href="faq.html" class="footer-link">FAQ</a><a href="contact.html" class="footer-link">Contact</a></div></div>
+    <div><div class="footer-title">More</div><div style="display:flex;flex-direction:column;gap:.6rem;"><a href="residential.html" class="footer-link">Residential</a><a href="commercial.html" class="footer-link">Commercial</a><a href="before-after.html" class="footer-link">Before &amp; After</a><a href="blog.html" class="footer-link">Blog</a><a href="booking.html" class="footer-link">Book Online</a></div></div>
+    <div><div class="footer-title">Contact</div><div style="display:flex;flex-direction:column;gap:.85rem;"><div style="display:flex;gap:.75rem;"><i class="fas fa-phone" style="color:var(--emerald);margin-top:.15rem;"></i><a href="tel:+15554672850" style="color:rgba(255,255,255,.6);font-size:.9rem;">(555) 467-2850</a></div><div style="display:flex;gap:.75rem;"><i class="fas fa-envelope" style="color:var(--emerald);margin-top:.15rem;"></i><a href="mailto:info@clearhaul.com" style="color:rgba(255,255,255,.6);font-size:.9rem;">info@clearhaul.com</a></div></div></div>
+  </div>
+  <div style="padding-top:2rem;border-top:1px solid rgba(255,255,255,.06);text-align:center;"><p style="color:rgba(255,255,255,.3);font-size:.82rem;">&copy; 2025 ClearHaul Junk Removal. All rights reserved.</p></div>
+</div></footer>
+
+<button class="scroll-top" id="scrollTop" onclick="scrollToTop()"><i class="fas fa-chevron-up"></i></button>
+<div class="float-quote"><a href="contact.html" class="btn-primary btn-lg" style="box-shadow:var(--glow-green),0 8px 32px rgba(0,0,0,.4);"><i class="fas fa-tag"></i> Free Quote</a></div>
+<div class="float-phone"><a href="tel:+15554672850" class="btn-gold" style="border-radius:50%;width:56px;height:56px;justify-content:center;font-size:1.2rem;"><i class="fas fa-phone"></i></a></div>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="script.js"></script>
+</body></html>

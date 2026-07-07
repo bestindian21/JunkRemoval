@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Frequently asked questions about ClearHaul Junk Removal. Learn about pricing, scheduling, what we take, eco-friendly practices, and more." />
+  <title>FAQ | ClearHaul Junk Removal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{navy:'#FFFFFF',emerald:{DEFAULT:'#E03A3E'},gold:'#FFD520'}}},corePlugins:{preflight:false}}</script>
+</head>
+<body>
+<div id="loading-screen"><div class="loader-logo">Clear<span class="green">Haul</span></div><div class="loader-bar"><div class="loader-bar-fill"></div></div><p class="loader-text">Loading...</p></div>
+
+<nav id="navbar" role="navigation">
+  <div class="container" style="display:flex;align-items:center;justify-content:space-between;gap:1rem;">
+    <a href="index.html" class="nav-logo">Clear<span class="green">Haul</span></a>
+    <div class="nav-links-desktop" style="display:flex;align-items:center;gap:1.4rem;">
+      <a href="index.html"        class="nav-link">Home</a>
+      <a href="about.html"        class="nav-link">About</a>
+      <a href="services.html"     class="nav-link">Services</a>
+      <a href="pricing.html"      class="nav-link">Pricing</a>
+      <a href="reviews.html"      class="nav-link">Reviews</a>
+      <a href="faq.html"          class="nav-link active">FAQ</a>
+      <a href="contact.html"      class="nav-link">Contact</a>
+      <div class="theme-btn" id="themeBtn"><i class="fas fa-sun"></i></div>
+    </div>
+    <div style="display:flex;align-items:center;gap:.75rem;flex-shrink:0;">
+      <a href="booking.html" class="btn-primary btn-sm"><i class="fas fa-calendar-check"></i> <span class="hide-sm">Book Now</span></a>
+      <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <button onclick="closeMobileMenu()" style="position:absolute;top:1.5rem;right:1.5rem;background:rgba(255,255,255,.08);border:none;border-radius:50%;width:44px;height:44px;color:white;font-size:1.1rem;cursor:pointer;"><i class="fas fa-xmark"></i></button>
+  <a href="index.html" class="mobile-nav-link" onclick="closeMobileMenu()">Home</a>
+  <a href="about.html" class="mobile-nav-link" onclick="closeMobileMenu()">About</a>
+  <a href="services.html" class="mobile-nav-link" onclick="closeMobileMenu()">Services</a>
+  <a href="pricing.html" class="mobile-nav-link" onclick="closeMobileMenu()">Pricing</a>
+  <a href="reviews.html" class="mobile-nav-link" onclick="closeMobileMenu()">Reviews</a>
+  <a href="faq.html" class="mobile-nav-link" onclick="closeMobileMenu()">FAQ</a>
+  <a href="contact.html" class="mobile-nav-link" onclick="closeMobileMenu()">Contact</a>
+  <a href="booking.html" class="btn-primary" style="margin-top:.5rem;padding:1rem 2.5rem;"><i class="fas fa-calendar-check"></i> Book Online</a>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="container" style="position:relative;z-index:1;">
+    <div class="breadcrumb"><a href="index.html">Home</a><span class="sep">/</span><span>FAQ</span></div>
+    <h1 class="page-hero-title" data-aos="fade-up">Got <span class="gradient-text">Questions?</span></h1>
+    <p class="page-hero-desc" data-aos="fade-up" data-aos-delay="100">Everything you need to know about our junk removal service: pricing, scheduling, what we haul, eco-friendly practices, and more.</p>
+    <a href="contact.html" class="btn-primary btn-lg" data-aos="fade-up" data-aos-delay="200"><i class="fas fa-comments"></i> Still Have Questions? Contact Us</a>
+  </div>
+</section>
+
+<!-- FAQ CATEGORIES -->
+<section class="section-py">
+  <div class="container" style="max-width:860px;">
+
+    <!-- Pricing -->
+    <div data-aos="fade-up" style="margin-bottom:3.5rem;">
+      <div style="display:flex;align-items:center;gap:.75rem;margin-bottom:1.5rem;">
+        <div style="width:42px;height:42px;background:linear-gradient(135deg,var(--emerald),var(--emerald-dk));border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;color:#fff;"><i class="fas fa-dollar-sign"></i></div>
+        <h2 style="font-family:var(--font-display);font-size:1.5rem;font-weight:700;">Pricing &amp; Payment</h2>
+      </div>
+      <div class="faq-list">
+
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-question"><span>How do you determine the price?</span><i class="fas fa-chevron-down faq-icon"></i></div>
+          <div class="faq-answer"><p>Our pricing is based primarily on the volume of junk: specifically how much space it takes up in our truck. We use quarter-load, half-load, three-quarter-load, and full-truck pricing tiers. Other factors that may affect the final price include weight (for very heavy items like concrete), difficulty of access (tight staircases, long carry distances), and any special handling required (e.g., pianos, safes). We always provide a firm quote before any work begins.</p></div>
+        </div>
+
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-question"><span>Is there a minimum charge?</span><i class="fas fa-chevron-down faq-icon"></i></div>
+          <div class="faq-answer"><p>Yes, our minimum job starts at $99 for small loads (up to a quarter of a truck). This covers our labor, fuel, and disposal fees. Even for a single item like an old recliner or small appliance, the $99 minimum applies.</p></div>
+        </div>
+
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-question"><span>What payment methods do you accept?</span><i class="fas fa-chevron-down faq-icon"></i></div>
+          <div class="faq-answer"><p>We accept cash, all major credit and debit cards (Visa, Mastercard, Amex, Discover), Venmo, Zelle, Apple Pay, and Google Pay. For commercial clients, we also offer invoice-based net-15 billing. Payment is collected after the job is complete and you've approved the haul.</p></div>
+        </div>
+
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-question"><span>Do you charge for travel or fuel?</span><i class="fas fa-chevron-down faq-icon"></i></div>
+          <div class="faq-answer"><p>No hidden fuel surcharges or travel fees. What we quote is what you pay. Our pricing already accounts for typical travel within our service area. For locations beyond 30 miles from our main hub, a small travel fee may be disclosed upfront in your quote.</p></div>
+        </div>
+
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-question"><span>Do you offer discounts or deals?</span><i class="fas fa-chevron-down faq-icon"></i></div>
+          <div class="faq-answer"><p>Yes! We offer: 10% off for first-time customers (online booking only), 15% senior/veteran discount, recurring service discounts for property managers and commercial clients, and referral credits: refer a friend and both of you save. Check our pricing page or ask your crew when booking.</p></div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Scheduling -->
+    <div data-aos="fade-up" style="margin-bottom:3.5rem;">
+      <div style="display:flex;align-items:center;gap:.75rem;margin-bottom:1.5rem;">
+        <div style="width:42px;height:42px;background:linear-gradient(135deg,var(--gold),var(--gold-dk));border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;color:var(--black);"><i class="fas fa-calendar"></i></div>
+        <h2 style="font-family:var(--font-display);font-size:1.5rem;font-weight:700;">Scheduling &amp; Availability</h2>
+      </div>
+      <div class="faq-list">
+
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-question"><span>How quickly can you come?</span><i class="fas fa-chevron-down faq-icon"></i></div>
+          <div class="faq-answer"><p>In most cases, we can be there the same day or next day. Our average response time is under 24 hours. For urgent situations, call us directly at (555) 467-2850 and we'll do our best to fit you in on an emergency basis, subject to availability.</p></div>
+        </div>
+
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-question"><span>What are your hours?</span><i class="fas fa-chevron-down faq-icon"></i></div>
+          <div class="faq-answer"><p>We operate 7 days a week, 7:00 AM to 7:00 PM. We also offer early-morning appointments starting at 6:00 AM and evening appointments until 9:00 PM for an additional scheduling fee, just ask when booking.</p></div>
+        </div>
+
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-question"><span>How do I schedule a pickup?</span><i class="fas fa-chevron-down faq-icon"></i></div>
+          <div class="faq-answer"><p>You can book in three ways: (1) Use our online booking wizard at booking.html, choosing your date, time, and services in minutes; (2) Call us at (555) 467-2850; (3) Text or email us using the contact form. Online bookings include a 10% first-time discount.</p></div>
+        </div>
+
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-question"><span>Do I need to be home during the pickup?</span><i class="fas fa-chevron-down faq-icon"></i></div>
+          <div class="faq-answer"><p>For most jobs, no, you don't need to be physically present as long as the items are accessible and you've confirmed the quote in advance. Simply let us know where the items are and leave a gate code or unlock access. We'll take photos of the cleared space and send them upon completion.</p></div>
+        </div>
+
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-question"><span>What if I need to cancel or reschedule?</span><i class="fas fa-chevron-down faq-icon"></i></div>
+          <div class="faq-answer"><p>No problem! Cancellations and reschedules are free if done at least 2 hours before your appointment. Same-day cancellations after crew dispatch may incur a small fee. Just call or text us and we'll accommodate you as best we can.</p></div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Services -->
+    <div data-aos="fade-up" style="margin-bottom:3.5rem;">
+      <div style="display:flex;align-items:center;gap:.75rem;margin-bottom:1.5rem;">
+        <div style="width:42px;height:42px;background:var(--black);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;color:#fff;"><i class="fas fa-truck"></i></div>
+        <h2 style="font-family:var(--font-display);font-size:1.5rem;font-weight:700;">What We Haul</h2>
+      </div>
+      <div class="faq-list">
+
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-question"><span>What types of items do you remove?</span><i class="fas fa-chevron-down faq-icon"></i></div>
+          <div class="faq-answer"><p>We haul almost anything non-hazardous: furniture (sofas, beds, dressers), appliances (fridges, washers, dryers, stoves), electronics, mattresses, hot tubs, yard waste, construction debris, office equipment, storage unit contents, and full estate or hoarder cleanouts. See our full services list on the Services page.</p></div>
+        </div>
+
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-question"><span>What can't you take?</span><i class="fas fa-chevron-down faq-icon"></i></div>
+          <div class="faq-answer"><p>Due to safety and environmental regulations, we cannot accept: asbestos or asbestos-containing materials, biohazardous/medical waste, liquid paint or motor oil (dry/solid okay), propane tanks, pesticides, herbicides, radioactive materials, and certain chemicals. If you're unsure, just ask, and we'll let you know and can point you to proper disposal options.</p></div>
+        </div>
+
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-question"><span>Do you disassemble furniture?</span><i class="fas fa-chevron-down faq-icon"></i></div>
+          <div class="faq-answer"><p>Yes! Our crew handles all necessary disassembly to get items out of your space safely: bed frames, large shelving units, modular office furniture, and more. There's no extra charge for basic disassembly. For complex items like built-in cabinetry, a small labor fee may apply.</p></div>
+        </div>
+
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-question"><span>Can you take just one item?</span><i class="fas fa-chevron-down faq-icon"></i></div>
+          <div class="faq-answer"><p>Absolutely, our minimum charge ($99) applies, but we're happy to take just one sofa, mattress, appliance, or other single item. Single-item pickups are quick and we often schedule them same-day.</p></div>
+        </div>
+
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-question"><span>Do you handle hoarding situations?</span><i class="fas fa-chevron-down faq-icon"></i></div>
+          <div class="faq-answer"><p>Yes, we have a specialized, compassionate team trained in hoarding cleanouts. We understand the sensitivity of these situations and work with full discretion and respect. We'll sort through items, salvaging donations and recyclables, and leave the space fully cleared. We can coordinate multiple trips and work at a pace that's comfortable for all involved.</p></div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Environmental -->
+    <div data-aos="fade-up" style="margin-bottom:3.5rem;">
+      <div style="display:flex;align-items:center;gap:.75rem;margin-bottom:1.5rem;">
+        <div style="width:42px;height:42px;background:linear-gradient(135deg,var(--emerald),var(--emerald-dk));border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;color:#fff;"><i class="fas fa-leaf"></i></div>
+        <h2 style="font-family:var(--font-display);font-size:1.5rem;font-weight:700;">Eco &amp; Donation</h2>
+      </div>
+      <div class="faq-list">
+
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-question"><span>Where does my junk go?</span><i class="fas fa-chevron-down faq-icon"></i></div>
+          <div class="faq-answer"><p>We sort everything at our facility. Usable items are donated to Habitat for Humanity, Salvation Army, and local charities. Recyclables (metal, electronics, cardboard) go to certified recycling partners. What's left goes to licensed disposal facilities. We divert 98% of collected material from landfills.</p></div>
+        </div>
+
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-question"><span>Do you accept donations only?</span><i class="fas fa-chevron-down faq-icon"></i></div>
+          <div class="faq-answer"><p>Yes! We offer a Donation Pickup service specifically for gently used items in good condition that you'd like to go to charity. This is a full-service pickup. We load, transport, and deliver to the charity. There is still a service fee for labor, but it's reduced from our standard rate. Call or book online to schedule.</p></div>
+        </div>
+
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-question"><span>Can I get a donation receipt for taxes?</span><i class="fas fa-chevron-down faq-icon"></i></div>
+          <div class="faq-answer"><p>Yes, we can provide donation receipts from our charity partners for eligible items. Request this when booking, and we'll document donated items during pickup and provide receipt documentation after delivery. Consult a tax professional regarding eligibility for deductions.</p></div>
+        </div>
+
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-question"><span>Do you recycle electronics (e-waste)?</span><i class="fas fa-chevron-down faq-icon"></i></div>
+          <div class="faq-answer"><p>Yes, all electronics are handled by certified e-waste recyclers who comply with EPA guidelines. This includes TVs, computers, monitors, printers, and other e-waste. There may be a small e-waste handling fee for large electronics like CRT televisions.</p></div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Process -->
+    <div data-aos="fade-up" style="margin-bottom:3.5rem;">
+      <div style="display:flex;align-items:center;gap:.75rem;margin-bottom:1.5rem;">
+        <div style="width:42px;height:42px;background:var(--black);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;color:#fff;"><i class="fas fa-gears"></i></div>
+        <h2 style="font-family:var(--font-display);font-size:1.5rem;font-weight:700;">The Process</h2>
+      </div>
+      <div class="faq-list">
+
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-question"><span>How does the pricing quote work on-site?</span><i class="fas fa-chevron-down faq-icon"></i></div>
+          <div class="faq-answer"><p>When our crew arrives, they'll survey the items to be removed and give you a firm, all-inclusive price before lifting a finger. The quote is based on truck volume, weight, and any special factors. You are never obligated to proceed. If you don't like the quote, we leave at no charge.</p></div>
+        </div>
+
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-question"><span>How long does a typical job take?</span><i class="fas fa-chevron-down faq-icon"></i></div>
+          <div class="faq-answer"><p>Most residential jobs take 1 to 2 hours from arrival to completion. Small single-item pickups can be done in 20 to 30 minutes. Larger cleanouts (full garage, estate, office) may take 3 to 5 hours or require multiple trips over 1 to 2 days. We'll give you a time estimate when you book.</p></div>
+        </div>
+
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-question"><span>Are your crews insured and background-checked?</span><i class="fas fa-chevron-down faq-icon"></i></div>
+          <div class="faq-answer"><p>Absolutely. All ClearHaul team members are W-2 employees (not contractors), fully insured with general liability and workers' compensation coverage, and have passed background checks. You're in safe hands.</p></div>
+        </div>
+
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-question"><span>Do you leave the area clean after removal?</span><i class="fas fa-chevron-down faq-icon"></i></div>
+          <div class="faq-answer"><p>Yes! We do a sweep of the cleared area after every job, removing small debris, dust, and residue left behind by the items. We want the space to look noticeably better than when we found it. Think of it as a light broom-clean after every haul.</p></div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Still Questions CTA -->
+    <div class="glass-card" style="text-align:center;padding:3rem;" data-aos="zoom-in">
+      <div style="font-size:2.5rem;margin-bottom:1rem;color:var(--emerald);"><i class="fas fa-comments"></i></div>
+      <h3 style="font-family:var(--font-display);font-size:1.5rem;font-weight:700;margin-bottom:.75rem;">Still Have Questions?</h3>
+      <p style="color:var(--ink-55);margin-bottom:2rem;max-width:400px;margin-left:auto;margin-right:auto;">Our team is available 7 days a week and happy to answer any questions before you book.</p>
+      <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
+        <a href="tel:+15554672850" class="btn-primary btn-lg"><i class="fas fa-phone"></i> Call Us Now</a>
+        <a href="contact.html" class="btn-outline btn-lg"><i class="fas fa-envelope"></i> Send a Message</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer style="padding:4rem 0 2rem;"><div class="container">
+  <div style="display:grid;grid-template-columns:2fr 1fr 1fr 1.5fr;gap:3rem;margin-bottom:3rem;">
+    <div><div class="nav-logo" style="font-size:1.75rem;margin-bottom:1rem;">Clear<span class="green">Haul</span></div><p style="color:rgba(255,255,255,.45);font-size:.9rem;line-height:1.7;max-width:280px;">Fast, affordable, eco-friendly junk removal for homes and businesses. Licensed, insured, locally owned.</p></div>
+    <div><div class="footer-title">Quick Links</div><div style="display:flex;flex-direction:column;gap:.6rem;"><a href="index.html" class="footer-link">Home</a><a href="about.html" class="footer-link">About</a><a href="services.html" class="footer-link">Services</a><a href="pricing.html" class="footer-link">Pricing</a><a href="reviews.html" class="footer-link">Reviews</a><a href="faq.html" class="footer-link">FAQ</a><a href="contact.html" class="footer-link">Contact</a></div></div>
+    <div><div class="footer-title">More</div><div style="display:flex;flex-direction:column;gap:.6rem;"><a href="residential.html" class="footer-link">Residential</a><a href="commercial.html" class="footer-link">Commercial</a><a href="before-after.html" class="footer-link">Before &amp; After</a><a href="blog.html" class="footer-link">Blog</a><a href="booking.html" class="footer-link">Book Online</a></div></div>
+    <div><div class="footer-title">Contact</div><div style="display:flex;flex-direction:column;gap:.85rem;"><div style="display:flex;gap:.75rem;"><i class="fas fa-phone" style="color:var(--emerald);margin-top:.15rem;"></i><a href="tel:+15554672850" style="color:rgba(255,255,255,.6);font-size:.9rem;">(555) 467-2850</a></div><div style="display:flex;gap:.75rem;"><i class="fas fa-envelope" style="color:var(--emerald);margin-top:.15rem;"></i><a href="mailto:info@clearhaul.com" style="color:rgba(255,255,255,.6);font-size:.9rem;">info@clearhaul.com</a></div></div></div>
+  </div>
+  <div style="padding-top:2rem;border-top:1px solid rgba(255,255,255,.06);text-align:center;"><p style="color:rgba(255,255,255,.3);font-size:.82rem;">&copy; 2025 ClearHaul Junk Removal. All rights reserved.</p></div>
+</div></footer>
+
+<button class="scroll-top" id="scrollTop" onclick="scrollToTop()"><i class="fas fa-chevron-up"></i></button>
+<div class="float-quote"><a href="contact.html" class="btn-primary btn-lg" style="box-shadow:var(--glow-green),0 8px 32px rgba(0,0,0,.4);"><i class="fas fa-tag"></i> Free Quote</a></div>
+<div class="float-phone"><a href="tel:+15554672850" class="btn-gold" style="border-radius:50%;width:56px;height:56px;justify-content:center;font-size:1.2rem;"><i class="fas fa-phone"></i></a></div>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="script.js"></script>
+</body></html>
